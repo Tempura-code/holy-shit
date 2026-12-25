@@ -4,7 +4,7 @@
 
 ![Christmas Relief title art](./share.jpg)
 
-A short Christmas arcade game about balance, timing and an extremely urgent bathroom break. The interface is in Traditional Chinese. Expect detailed 3D bathroom humour and slapstick sound effects.
+A short Christmas arcade game about balance, timing and an extremely urgent bathroom break. Play in English on a phone or computer. Expect detailed 3D bathroom humor and slapstick sound effects.
 
 ## Controls
 
@@ -18,7 +18,7 @@ A short Christmas arcade game about balance, timing and an extremely urgent bath
 
 You can also hold and drag the mouse. The first round rewards a well-timed release. The second requires steady pressure. In the third, let go before reaching the red line. Each round starts on your first input, so you can read the instructions without spending time.
 
-Choose the collection on the title screen to rotate the Blender models and practise a single stage. Finish a round in practice or clear the full game to unlock an instant replay of your run. Use the arrow keys to inspect individual frames.
+Choose Collection on the title screen to rotate the Blender models and practice a single stage. Finish a round in practice or clear the full game to unlock an instant replay of your run. Use the arrow keys to inspect individual frames.
 
 ## Runtime
 
